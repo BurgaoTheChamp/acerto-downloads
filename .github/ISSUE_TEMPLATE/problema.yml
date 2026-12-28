@@ -1,0 +1,32 @@
+name: Relatar um problema
+description: Algo no Acerto não funcionou como devia
+labels: [problema]
+body:
+  - type: markdown
+    attributes:
+      value: Esta página é pública. Não escreva chaves, senhas nem dados pessoais.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Acerto
+      description: Está na primeira linha do LEIA-ME.txt, na pasta do app.
+      placeholder: 0.8.1
+    validations:
+      required: true
+  - type: input
+    id: carro
+    attributes:
+      label: Carro e pista
+      placeholder: Ferrari 296 LMGT3 Evo, em Silverstone
+  - type: textarea
+    id: relato
+    attributes:
+      label: O que aconteceu
+      description: O que você fez, o que esperava e o que apareceu. Uma foto da tela ajuda muito.
+    validations:
+      required: true
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro do app
+      description: Abra a pasta %APPDATA%\Acerto e arraste para cá o arquivo acerto.log.

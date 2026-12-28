@@ -1,0 +1,11 @@
+name: Dar uma ideia
+description: Algo que o Acerto podia fazer
+labels: [ideia]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia
+      description: Conte em que momento ela ajudaria, na pista ou no box.
+    validations:
+      required: true
