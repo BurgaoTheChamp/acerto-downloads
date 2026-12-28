@@ -4,7 +4,7 @@
 
 Engenheiro de pista para o Le Mans Ultimate. Ele lê a telemetria do seu carro, diz uma mudança de setup por vez, com o motivo, e confere no cronômetro se ela fica ou se é para desfazer.
 
-**[Baixar a versão mais nova](https://github.com/BurgaoTheChamp/acerto-downloads/releases/latest)**
+**[Baixar a versão mais nova](https://acerto-site.acertoapp.workers.dev/baixar)**
 
 O que o app faz, com fotos e perguntas, está no [site do Acerto](https://acerto-site.acertoapp.workers.dev).
 
@@ -16,7 +16,7 @@ O que o app faz, com fotos e perguntas, está no [site do Acerto](https://acerto
 
 Cada conta Steam ganha 7 dias com tudo liberado.
 
-Se o Windows disser que protegeu o computador, clique em Mais informações e depois em Executar assim mesmo. Isso acontece porque o programa ainda não tem assinatura digital. Cada versão traz o código SHA-256 do arquivo, para você conferir se ele é o nosso.
+Se o Windows disser que protegeu o computador, clique em Mais informações e depois em Executar assim mesmo. Isso acontece porque o programa ainda não tem assinatura digital. A página de download traz o código SHA-256 do arquivo, para você conferir se ele é o nosso.
 
 ## O que precisa
 
@@ -28,6 +28,6 @@ Windows 10 ou 11, de 64 bits, e o Le Mans Ultimate na Steam.
 
 ## Sobre este repositório
 
-Aqui ficam só os arquivos para baixar. O código do Acerto é fechado, e o uso segue a [licença](LICENSE).
+É o endereço público do Acerto no GitHub, para relatar problemas e dar ideias. O código é fechado, e o uso segue a [licença](LICENSE).
 
 O Acerto é independente. Não é um produto da Valve, da Studio 397 nem da Motorsport Games.
