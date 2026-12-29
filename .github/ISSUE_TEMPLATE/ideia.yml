@@ -1,5 +1,5 @@
 name: Dar uma ideia / Suggest an idea
-description: Algo que o Acerto podia fazer. / Something Acerto could do.
+description: Algo que o Acerto Setup podia fazer. / Something Acerto Setup could do.
 labels: [ideia]
 body:
   - type: textarea
