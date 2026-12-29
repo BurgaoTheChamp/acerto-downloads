@@ -13,7 +13,7 @@ body:
     attributes:
       label: Versão do Acerto / Acerto version
       description: Está no alto da aba Preferências. / It's at the top of the Preferences tab.
-      placeholder: 0.9.0
+      placeholder: 0.9.1
     validations:
       required: true
   - type: input

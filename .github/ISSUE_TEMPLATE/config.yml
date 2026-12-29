@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Discord
+    url: https://acerto-site.acertoapp.workers.dev/discord
+    about: Dúvidas, problemas e conversa. / Questions, problems and chat.
   - name: Passo a passo / Step by step
     url: https://acerto-site.acertoapp.workers.dev/ajuda
     about: Primeira vez, overlay, instalar setups e mensagens de licença. / First time, overlay, installing setups and license messages.

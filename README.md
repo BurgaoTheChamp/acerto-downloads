@@ -24,9 +24,13 @@ Se o Windows disser que protegeu o computador, clique em Mais informações e de
 
 Windows 10 ou 11, de 64 bits, e o Le Mans Ultimate na Steam.
 
-## Achou um problema?
+Se o antivírus reclamar, deixe ele ligado e veja [o que fazer](https://acerto-site.acertoapp.workers.dev/ajuda#antivirus).
 
-[Conte aqui](https://github.com/BurgaoTheChamp/acerto-downloads/issues/new/choose). Diga a versão, o carro, a pista e o que aconteceu. A página é pública: não escreva chaves nem dados pessoais.
+## Dúvida ou problema?
+
+O lugar é o [Discord do Acerto](https://acerto-site.acertoapp.workers.dev/discord). Diga a versão, o carro, a pista e o que aconteceu.
+
+Não usa Discord? [Conte aqui](https://github.com/BurgaoTheChamp/acerto-downloads/issues/new/choose). Os dois lugares são públicos: não escreva chaves nem dados pessoais.
 
 ## Sobre este repositório
 
@@ -48,6 +52,8 @@ Each Steam account gets 7 days with everything unlocked. You need 64-bit Windows
 
 If Windows says it protected your PC, click More info and then Run anyway. This happens because the program doesn't have a digital signature yet. The download page has the file's SHA-256 code, so you can check it's ours.
 
-Found a problem or have an idea? [Tell us here](https://github.com/BurgaoTheChamp/acerto-downloads/issues/new/choose). The page is public: don't write keys or personal details.
+If your antivirus complains, leave it on and see [what to do](https://acerto-site.acertoapp.workers.dev/ajuda?l=en#antivirus).
+
+Got a question, a problem or an idea? The place is [Acerto's Discord](https://acerto-site.acertoapp.workers.dev/discord?l=en). Not on Discord? [Tell us here](https://github.com/BurgaoTheChamp/acerto-downloads/issues/new/choose). Both places are public: don't write keys or personal details.
 
 Acerto is closed source and independent. It is not a product of Valve, Studio 397 or Motorsport Games.
