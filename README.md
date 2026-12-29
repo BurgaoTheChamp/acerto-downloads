@@ -20,11 +20,11 @@ Cada conta Steam ganha 7 dias com tudo liberado. Depois da primeira vez, o app b
 
 Se o Windows disser que protegeu o computador, clique em Mais informações e depois em Executar assim mesmo. Isso acontece porque o programa ainda não tem assinatura digital. A página de download traz o código SHA-256 do arquivo, para você conferir se ele é o nosso.
 
+Se o antivírus reclamar, deixe ele ligado e veja [o que fazer](https://acerto-site.acertoapp.workers.dev/ajuda#antivirus).
+
 ## O que precisa
 
 Windows 10 ou 11, de 64 bits, e o Le Mans Ultimate na Steam.
-
-Se o antivírus reclamar, deixe ele ligado e veja [o que fazer](https://acerto-site.acertoapp.workers.dev/ajuda#antivirus).
 
 ## Dúvida ou problema?
 
