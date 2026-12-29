@@ -1,32 +1,35 @@
-name: Relatar um problema
-description: Algo no Acerto não funcionou como devia
+name: Relatar um problema / Report a problem
+description: Algo no Acerto não funcionou como devia. / Something in Acerto didn't work as it should.
 labels: [problema]
 body:
   - type: markdown
     attributes:
-      value: Esta página é pública. Não escreva chaves, senhas nem dados pessoais.
+      value: |
+        Esta página é pública. Não escreva chaves, senhas nem dados pessoais.
+
+        This page is public. Don't write keys, passwords or personal details.
   - type: input
     id: versao
     attributes:
-      label: Versão do Acerto
-      description: Está na primeira linha do LEIA-ME.txt, na pasta do app.
-      placeholder: 0.8.1
+      label: Versão do Acerto / Acerto version
+      description: Está no alto da aba Preferências. / It's at the top of the Preferences tab.
+      placeholder: 0.9.0
     validations:
       required: true
   - type: input
     id: carro
     attributes:
-      label: Carro e pista
-      placeholder: Ferrari 296 LMGT3 Evo, em Silverstone
+      label: Carro e pista / Car and track
+      placeholder: Ferrari 296 LMGT3 Evo, Silverstone
   - type: textarea
     id: relato
     attributes:
-      label: O que aconteceu
-      description: O que você fez, o que esperava e o que apareceu. Uma foto da tela ajuda muito.
+      label: O que aconteceu / What happened
+      description: O que você fez, o que esperava e o que apareceu. Uma foto da tela ajuda muito. / What you did, what you expected and what showed up. A screenshot helps a lot.
     validations:
       required: true
   - type: textarea
     id: registro
     attributes:
-      label: Registro do app
-      description: Abra a pasta %APPDATA%\Acerto e arraste para cá o arquivo acerto.log.
+      label: Registro do app / App log
+      description: Abra a pasta %APPDATA%\Acerto e arraste para cá o arquivo acerto.log. / Open the %APPDATA%\Acerto folder and drag the acerto.log file here.

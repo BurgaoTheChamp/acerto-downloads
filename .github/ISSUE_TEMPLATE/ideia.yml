@@ -1,11 +1,11 @@
-name: Dar uma ideia
-description: Algo que o Acerto podia fazer
+name: Dar uma ideia / Suggest an idea
+description: Algo que o Acerto podia fazer. / Something Acerto could do.
 labels: [ideia]
 body:
   - type: textarea
     id: ideia
     attributes:
-      label: Qual é a ideia
-      description: Conte em que momento ela ajudaria, na pista ou no box.
+      label: Qual é a ideia / What's the idea
+      description: Conte em que momento ela ajudaria, na pista ou no box. / Tell us when it would help, on track or in the pits.
     validations:
       required: true
